@@ -5,82 +5,197 @@ title: Monmouth County Surf Forecast
 
 ![wave picture](/assets/images/wave_example_banner.jpg "Belmar A Frame")
 
-**Last Update:  11/29/2026 14:30**
+**Last Update:  12/04/2026 14:45**
 
 **Link to Free Surf Cams:** [Beach Cams](https://thesurfersview.com/live-cams/new-jersey/)
 
 ---
 
-## Forecast for 11/29 - 12/4
+## Forecast for 12/5 - 12/11
 
-Another swell is expected for Monday 11/30. This will be a SSW swell, so the waves need to wrap in. A strong offshore wind switch is expected meaning wave heights drop quick and it will take a bit of power out of the already steep angled surf. Shape will be quite nice at this angle though. Considerably larger at SE facing beaches further south.
+Slow weekend with tiny but clean waves on Saturday 12/5 and onshore waves expected Sunday.
 
-Surf looks flat from Tuesday-Friday with 12/5 being the next day to watch. It looks like we could be getting back-back-back south swells over the next couple of weeks, so that could be fun!
+Monday, 12/7, looks really interesting at this time. A fairly strong, steep angled south swell is likely at this time with a wind switch expected mid-day. Note that a wind switch is guarenteed with this setup. Solid wave heights are expected if the model forecasts hold.
 
-Next solid swell event could be around 12/15, but that's pretty far out.
+Watching Tuesday 12/8 for leftovers in the waist high range (give or take) and cross-offshore winds.
+
+Mid-week looks slow but another swell is possible from a fast moving coastal low late week. Stay tuned for that.
 
 
 ---
 
-### Monday 11/30
+### Saturday 12/5
 
 | Time   |   Wave Direction |   Swell Height |   Period |   Energy Percentile | Wind Direction   |   Wind Speed |   Water Level |
 |:-------|-----------------:|---------------:|---------:|--------------------:|:-----------------|-------------:|--------------:|
-| 06:00  |            175   |            4.7 |      5.8 |                17   | SSW              |         23   |          -1.6 |
-| 08:00  |            165   |            6.4 |      6.2 |                41.7 | SW               |         23.9 |           0.5 |
-| 10:00  |            165   |            6.2 |      7.1 |                52.8 | WSW              |         15.6 |           2.3 |
-| 12:00  |            175   |            6   |      7.6 |                53.8 | W                |         20.4 |           1.9 |
-| 14:00  |            175   |            6.3 |      8   |                62   | W                |         25   |           0.8 |
-| 16:00  |            175   |            6.4 |      8.2 |                64.9 | WNW              |         24.4 |          -1   |
-| 18:00  |            177.6 |            6.5 |      8.3 |                65.4 | NW               |         25.7 |          -2.6 |
+| 06:00  |              165 |            3   |      5   |                 3.6 | WSW              |         10.5 |           1.2 |
+| 08:00  |              165 |            3   |      5.4 |                 5.4 | WSW              |         10.7 |          -0.6 |
+| 10:00  |              165 |            3   |      5.5 |                 6.5 | W                |         11   |          -2.1 |
+| 12:00  |              175 |            2.9 |      5.7 |                 5.5 | W                |          9.6 |          -1.6 |
+| 14:00  |              175 |            2.9 |      5.8 |                 5.6 | W                |          9   |           0   |
+| 16:00  |              175 |            2.8 |      5.8 |                 5.3 | W                |          8.5 |           1.1 |
+| 18:00  |              175 |            2.7 |      5.9 |                 5.4 | NW               |          8.6 |           0.8 |
 
 
-**Prediction for NY Harbor Buoy**
 
+| Time   |   sdir_1 |   swell_1 |   period_1 |   sdir_3 |   swell_3 |   period_3 |
+|:-------|---------:|----------:|-----------:|---------:|----------:|-----------:|
+| 06:00  |     84.5 |       1   |        4.5 |    169.4 |       2.8 |        5.3 |
+| 08:00  |     88.1 |       1.1 |        4.5 |    169.9 |       2.8 |        5.6 |
+| 10:00  |     88.1 |       1   |        4.5 |    171.8 |       2.8 |        5.8 |
+| 12:00  |     87.6 |       1   |        4.6 |    172.6 |       2.8 |        5.9 |
+| 14:00  |     86.6 |       1   |        4.7 |    172.6 |       2.7 |        6   |
+| 16:00  |     85.7 |       0.9 |        4.7 |    173.1 |       2.6 |        6   |
+| 18:00  |     87.6 |       0.9 |        4.8 |    172.7 |       2.5 |        6.2 |
 
-| Time   |   Angle 1 |   Swell 1 |   Period 1 |   WW Angle |   Wind Wave |   WW Period |
-|:-------|----------:|----------:|-----------:|-----------:|------------:|------------:|
-| 07:00  |       0   |       0   |        0   |      175.3 |         4.7 |         6.1 |
-| 13:00  |     172.5 |       4.8 |        7.5 |      259   |         2.6 |         3.8 |
-| 19:00  |     167.5 |       4.1 |        8.3 |      316.4 |         3.8 |         4.5 |
-
-
-**Prediction for Barnegat Light Buoy**
-
-| Time   |   Angle 1 |   Swell 1 |   Period 1 |   WW Angle |   Wind Wave |   WW Period |
-|:-------|----------:|----------:|-----------:|-----------:|------------:|------------:|
-| 07:00  |     178.3 |       4.9 |        6.4 |        0   |         0   |         0   |
-| 13:00  |     172   |       5.2 |        7.8 |      261.8 |         2.6 |         3.8 |
-| 19:00  |     166.4 |       4.3 |        8.4 |      325.4 |         3.9 |         4.6 |
 
 
 | Time   | Tide   |   Height (ft) |
 |:-------|:-------|--------------:|
-| 05:22  | L      |          0.42 |
-| 11:51  | H      |          4.78 |
-| 18:15  | L      |          0.04 |
+| 04:12  | H      |          4.82 |
+| 10:27  | L      |          0.24 |
+| 16:32  | H      |          3.97 |
+| 22:30  | L      |          0.15 |
 
-Pretty significant downgrade in the forecasted wave heights overnight, but the overall swell angle looks a little more favorable given the lower period values. All in all, this still looks pretty good, just not quite as much swell as we could have seen. These waves should have particularly good shape, given the size and angle.
+Not going to sugar coat it, this looks pretty terrible overall. Expect clean waves in the knee high range.
 
-Wave heights should be in the stomach-chest range for the AM. Larger sets for SE facing beaches further south.
+Notes: Incredibly weak surf
 
-The main factor is going to be the wind forecast. We have a wind switch following a frontal passage that will swing from strong south to strong WSW. We're talking 20kts+ for the AM and closer to 30kts for the afternoon. Gusts in the afternoon are likely to be near or at gale strength.
+Best board: longboard or longerboard
 
-Overall, I'd plan on trying to get out there on the dropping tide sometime mid-AM.
+### Sunday 12/6
 
-Notes: Looks fun! Avoid the high tide.
+| Time   |   Wave Direction |   Swell Height |   Period |   Energy Percentile | Wind Direction   |   Wind Speed |   Water Level |
+|:-------|-----------------:|---------------:|---------:|--------------------:|:-----------------|-------------:|--------------:|
+| 06:00  |               45 |            3.5 |      4   |                 1.6 | ENE              |         16   |           2.2 |
+| 08:00  |               85 |            3.7 |      4.7 |                 9.1 | ENE              |         15.3 |           0.6 |
+| 10:00  |               95 |            3.9 |      5.3 |                18.4 | E                |         15.5 |          -0.9 |
+| 12:00  |               95 |            4   |      5.6 |                23.7 | E                |         14.9 |          -1.6 |
+| 14:00  |               95 |            4   |      5.8 |                27.2 | ESE              |         15   |          -0.3 |
+| 16:00  |               85 |            4.1 |      5.9 |                28.4 | ESE              |         15.2 |           1.3 |
+| 18:00  |               85 |            4.2 |      6   |                31.3 | SE               |         16   |           1.9 |
 
-Best board: daily driver
 
-### Tuesday 12/1 - Friday 12/4
 
-Flat
+| Time   |   sdir_1 |   swell_1 |   period_1 |   sdir_3 |   swell_3 |   period_3 |
+|:-------|---------:|----------:|-----------:|---------:|----------:|-----------:|
+| 06:00  |     39.6 |       3   |        4.1 |    168.5 |       1.8 |        6.5 |
+| 08:00  |     61.5 |       3.3 |        4.7 |    169.7 |       1.6 |        6.4 |
+| 10:00  |     74.7 |       3.6 |        5.3 |    169.8 |       1.4 |        6.2 |
+| 12:00  |     81.5 |       3.8 |        5.7 |    171.1 |       1.2 |        6.2 |
+| 14:00  |     85.3 |       3.9 |        5.9 |    173.8 |       1.1 |        6   |
+| 16:00  |     88   |       4   |        6   |    185.2 |       1   |        6.5 |
+| 18:00  |     93.1 |       4.2 |        6.3 |    185.9 |       0.7 |        5.8 |
 
-### Saturday 12/5
 
-Another (weak) south swell is expected sometime around next weekend. This isn't currently looking like a particularly good swell event, but there could be rideable waves in the water.
 
-Low expectations but check back later.
+| Time   | Tide   |   Height (ft) |
+|:-------|:-------|--------------:|
+| 04:58  | H      |          4.94 |
+| 11:12  | L      |          0.13 |
+| 17:19  | H      |          3.97 |
+| 23:12  | L      |          0.19 |
+
+Onshore wind for poor conditions. Watch Monday.
+
+### Monday 12/7
+
+| Time   |   Wave Direction |   Swell Height |   Period |   Energy Percentile | Wind Direction   |   Wind Speed |   Water Level |
+|:-------|-----------------:|---------------:|---------:|--------------------:|:-----------------|-------------:|--------------:|
+| 06:00  |            145   |            8.2 |      6.7 |                70.2 | SSW              |         28.7 |           2.8 |
+| 08:00  |            176.7 |            8.7 |      7.4 |                68.1 | SSW              |         25.6 |           0.7 |
+| 10:00  |            175   |            8.1 |      8   |                73.5 | WSW              |         20   |          -1   |
+| 12:00  |            175   |            7.4 |      8.3 |                72.5 | W                |         19.5 |          -2   |
+| 14:00  |            175   |            6.8 |      8.4 |                69.4 | WNW              |         19.7 |          -1.9 |
+| 16:00  |            175   |            6.2 |      8.3 |                64.6 | WNW              |         20.1 |          -0.2 |
+| 18:00  |            175   |            5.8 |      8.2 |                59.5 | NW               |         19.4 |           1.1 |
+
+
+
+| Time   |   sdir_1 |   swell_1 |   period_1 |   sdir_2 |   swell_2 |   period_2 |   sdir_3 |   swell_3 |   period_3 |
+|:-------|---------:|----------:|-----------:|---------:|----------:|-----------:|---------:|----------:|-----------:|
+| 06:00  |      0   |       0   |        0   |      0   |         0 |        0   |    161.6 |       8.2 |        6.9 |
+| 08:00  |      0   |       0   |        0   |      0   |         0 |        0   |    169.6 |       8.7 |        7.5 |
+| 10:00  |     66.3 |       0.3 |        8.2 |      0   |         0 |        0   |    172.5 |       8.1 |        8.2 |
+| 12:00  |      0   |       0   |        0   |      0   |         0 |        0   |    173.6 |       7.4 |        8.4 |
+| 14:00  |     76.7 |       0.3 |        9.1 |      0   |         0 |        0   |    175.6 |       6.8 |        8.5 |
+| 16:00  |     78.1 |       0.4 |        9   |      0   |         0 |        0   |    180.2 |       6.2 |        8.4 |
+| 18:00  |     78.9 |       0.4 |        8.9 |    305.3 |         3 |        3.6 |    171.5 |       5   |        8.3 |
+
+
+
+| Time   | Tide   |   Height (ft) |
+|:-------|:-------|--------------:|
+| 05:40  | H      |          5    |
+| 11:57  | L      |          0.06 |
+| 18:02  | H      |          3.98 |
+| 23:53  | L      |          0.24 |
+
+Definitely interesting. Model numbers have been jumping around, but this system overall is looking pretty healthy. I'd expect decent waves with somewhat challenging conditions. Head high waves are likely early with chest-head high conditions expected in the afternoon.
+
+Expect pretty strong currents and strong offshore winds after the wind switch. I'd avoid the mid-day low tide, but it'll probably be working somewhere if that's your only window.
+
+Otherwise, the afternoon/evening looks very, very good!
+
+Notes: Looks fun! Beginners should sit this one out.
+
+Best board: daily driver or shortboard but most boards will work.
+
+### Tuesday 12/8
+
+| Time   |   Wave Direction |   Swell Height |   Period |   Energy Percentile | Wind Direction   |   Wind Speed |   Water Level |
+|:-------|-----------------:|---------------:|---------:|--------------------:|:-----------------|-------------:|--------------:|
+| 06:00  |              185 |            3.6 |      7.7 |                24.6 | NW               |         13.7 |           2   |
+| 08:00  |              185 |            3.4 |      7.6 |                20.5 | NW               |         12.7 |           1.5 |
+| 10:00  |              185 |            3.2 |      7.5 |                17.7 | NW               |         12.1 |          -0.5 |
+| 12:00  |              185 |            2.9 |      7.4 |                14.5 | WNW              |          9.7 |          -2.2 |
+| 14:00  |              185 |            2.7 |      7.3 |                11.1 | WNW              |          7.7 |          -2.1 |
+| 16:00  |              185 |            2.4 |      7.2 |                 8.5 | W                |          6.8 |          -0.5 |
+| 18:00  |              185 |            2.3 |      7.1 |                 6.6 | W                |          6   |           0.8 |
+
+
+
+| Time   |   sdir_1 |   swell_1 |   period_1 |   sdir_2 |   swell_2 |   period_2 |   sdir_3 |   swell_3 |   period_3 |
+|:-------|---------:|----------:|-----------:|---------:|----------:|-----------:|---------:|----------:|-----------:|
+| 06:00  |     94.2 |       0.9 |       10.1 |    332.4 |       2.4 |        4.2 |    169.8 |       2.5 |        7.8 |
+| 08:00  |    101.9 |       1.1 |        9.8 |    331.5 |       2.2 |        4   |    174.1 |       2.3 |        7.8 |
+| 10:00  |    101.9 |       1.2 |        9.6 |    272.7 |       2   |        3.5 |    174   |       2.1 |        7.6 |
+| 12:00  |    101.1 |       1.1 |        9.6 |    329.8 |       1.8 |        3.6 |    173.4 |       2   |        7.5 |
+| 14:00  |    103.1 |       1.2 |        9.7 |    340   |       1.4 |        3.6 |    176.8 |       1.9 |        7.4 |
+| 16:00  |    103.6 |       1.1 |        9.7 |    341.7 |       1.1 |        3.4 |    175.7 |       1.8 |        7.3 |
+| 18:00  |    103.7 |       1.1 |        9.6 |    341.6 |       0.9 |        3.2 |    174.7 |       1.8 |        7.2 |
+
+
+
+| Time   | Tide   |   Height (ft) |
+|:-------|:-------|--------------:|
+| 06:19  | H      |          5.02 |
+| 12:40  | L      |          0.01 |
+| 18:43  | H      |          3.96 |
+
+We could see some leftovers in the waist high range give or take. Wind isn't ideal, but will probably be ok at the right spot.
+
+Not flawless, but worth a look after the AM high tide.
+
+Notes: Fun with low expectations
+
+Best board: groveler or small wave board
+
+### Wednesday 12/9
+
+Flat or near flat
+
+### Thursday 12/10
+
+Near flat; watch Friday
+
+### Friday 12/11
+
+Still too early to call, but a fast moving coastal low is expected to move through our swell window. Lots of uncertainty this far out though. This setup isn't a slam dunk and there is still a chance we don't see much from this.
+
+Essentially, we're missing the high pressure that blocks the exit of the low and strengthens the winds back towards land.
+
+Notes: Check back later
 
 
 ---
