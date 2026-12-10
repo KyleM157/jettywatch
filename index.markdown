@@ -13,7 +13,7 @@ title: Monmouth County Surf Forecast
 
 ## Forecast for 12/5 - 12/11
 
-Friday 12/11 is tough to call with models not aggreeing with one another. I'd plan on taking a look later in the day.
+Friday 12/11 is tough to call with models not agreeing with one another. I'd plan on taking a look later in the day.
 
 Monday 12/14: New swell builds
 
@@ -61,15 +61,15 @@ The active pattern is likely to continue into the Christmas holiday!
 | 14:40  | L      |          0.08 |
 | 20:44  | H      |          3.7  |
 
-Good chance we see surfable waves on Friday, but this doesn't look particularly great. We have a really fast moving coastal low that should be moving through our swell window. This looks really short lived and timing will be important. I'd expect roughly stomach high surf (during the best window of conditions). Don't be surprised if you don't see much on the cams early AM with the high tide.
+We have a fast moving coastal low without the high pressure to the north/northeast that would normally block it's exit like we've been seeing with ealier Nor'easters. This significantly limits the amount of swell we'll recieve from this system.
 
-Wind is likely to shift cross-offshore as the system moves past our region assuming this storm track holds. Note that this will be a strong wind switch, just not quite as strong as what we saw on 12/7.
+Models are definitely struggling with this setup and there's still a fair chance that this turns out better/worse than the forecast above.
 
-The dropping tide between 10am and noon looks best as of right now.
+Earlier model runs were showing a window around 11am for the best conditions. Now, it looks closer to end of day. I'd plan on watching your local wind forecast and the buoy readings to dial in the best time to go.
 
 Notes: Nothing amazing, but likely fun if the model forecasts hold and you get the timing right. There's still some uncertianty at this time.
 
-Best board: groveler or daily driver
+Best board: groveler
 
 ### Saturday 12/12
 
