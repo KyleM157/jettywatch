@@ -5,9 +5,9 @@ title: Monmouth County Surf Forecast
 
 ![wave picture](/assets/images/wave_example_banner.jpg "Belmar A Frame")
 
-**Last Update:  12/10/2026 12:00 (Next Update likely 12/13)**
+**Last Update:  12/14/2026 13:45**
 
-**Link to Free Surf Cams:** [Beach Cams](https://thesurfersview.com/live-cams/new-jersey/)
+**Link to Free Surf Cams (surfersview.com):** [Beach Cams](https://thesurfersview.com/live-cams/new-jersey/)
 
 ---
 
@@ -15,7 +15,7 @@ title: Monmouth County Surf Forecast
 
 Potentially a very fun week of surf!
 
-Note that this relies on a coupld of small lows tracking up through the west Atlantic to boost the swell numbers a bit.
+Note that this relies on a coupld of small lows tracking up through the west Atlantic to boost the swell numbers a bit. At this point, this looks likely. There's really too much to say for the purposes of this forecast. Look for a blog post soon!
 
 - Tuesday 12/15: Watching for 1.5 OH surf with SW winds expected.
 
@@ -39,25 +39,25 @@ Stormy weather, strong wind. New south swell build as a warm front moves in to o
 
 | Time   |   Wave Direction |   Swell Height |   Period |   Energy Percentile | Wind Direction   |   Wind Speed |   Water Level |
 |:-------|-----------------:|---------------:|---------:|--------------------:|:-----------------|-------------:|--------------:|
-| 06:00  |            162.2 |           11   |     11.6 |                98.4 | SSW              |         16.4 |          -1.1 |
-| 08:00  |            155   |           10.9 |     12   |                99   | SSW              |         15   |           0.1 |
-| 10:00  |            155   |           10.6 |     12   |                98.9 | SSW              |         14.7 |           1.4 |
-| 12:00  |            162.4 |           10.2 |     12   |                98.4 | SSW              |         14.9 |           1.5 |
-| 14:00  |            165   |            9.9 |     12   |                98.1 | SSW              |         14.9 |          -0.3 |
-| 16:00  |            165   |            9.6 |     11.9 |                97.8 | SSW              |         14.6 |          -1.8 |
-| 18:00  |            165   |            9.2 |     11.7 |                97.2 | SSW              |         13.3 |          -1.7 |
+| 06:00  |            162.4 |           10   |     11.2 |                97.4 | SSW              |         12.1 |          -0.9 |
+| 08:00  |            155   |           10.1 |     11.6 |                98.3 | SSW              |         11.7 |           0.2 |
+| 10:00  |            155   |           10.3 |     12   |                98.7 | SSW              |         12.8 |           1.6 |
+| 12:00  |            162.4 |           10.2 |     12.1 |                98.5 | SSW              |         13.3 |           1.6 |
+| 14:00  |            162.4 |            9.9 |     12.1 |                98.4 | SSW              |         13.6 |          -0.3 |
+| 16:00  |            165   |            9.5 |     12.1 |                97.9 | SSW              |         13.1 |          -1.6 |
+| 18:00  |            165   |            9.2 |     12   |                97.6 | SSW              |         13   |          -1.7 |
 
 
 
 | Time   |   sdir_1 |   swell_1 |   period_1 |
 |:-------|---------:|----------:|-----------:|
-| 06:00  |    156.3 |      11   |       11.9 |
-| 08:00  |    154.9 |      11   |       12.2 |
-| 10:00  |    154   |      10.6 |       12.2 |
-| 12:00  |    153.4 |      10.2 |       12.2 |
-| 14:00  |    153.4 |       9.9 |       12.2 |
-| 16:00  |    153.7 |       9.6 |       12.1 |
-| 18:00  |    153.6 |       9.2 |       11.9 |
+| 06:00  |    153.7 |      10   |       11.4 |
+| 08:00  |    151.5 |      10.1 |       11.9 |
+| 10:00  |    151.2 |      10.3 |       12.2 |
+| 12:00  |    151.4 |      10.2 |       12.3 |
+| 14:00  |    151.6 |       9.9 |       12.3 |
+| 16:00  |    151.7 |       9.5 |       12.2 |
+| 18:00  |    152   |       9.3 |       12.1 |
 
 
 
@@ -68,9 +68,9 @@ Stormy weather, strong wind. New south swell build as a warm front moves in to o
 | 17:10  | L      |          0.42 |
 | 23:42  | H      |          3.67 |
 
-All eyes on the wind as there won't be a shortage of swell. Depending on the actual storm track, wind could vary from SSW to WSW.
+Definitely down a bit from the earlier model runs, but we're still looking at solid overhead surf in the 1.5OH range for most of the day. If I had to give wave heights I've say 7-10ft faces with the larger values earlier in the day.
 
-Conditions could be flawless, but it wouldn't be surprising if there is some south in actual wind we see. Either way, it's likely doable for the very experienced surfer at some point during the day.
+Wind is SSW for imperfect but likely doable conditions at the right spot.
 
 Notes: Firing surf. Watch the wind. Know your limits; most surfers are better off waiting until Wednesday.
 
@@ -79,25 +79,25 @@ Notes: Firing surf. Watch the wind. Know your limits; most surfers are better of
 
 | Time   |   Wave Direction |   Swell Height |   Period |   Energy Percentile | Wind Direction   |   Wind Speed |   Water Level |
 |:-------|-----------------:|---------------:|---------:|--------------------:|:-----------------|-------------:|--------------:|
-| 06:00  |              165 |            7.3 |     10.9 |                92.5 | NW               |         16   |          -1.9 |
-| 08:00  |              165 |            7.2 |     10.8 |                91.9 | NW               |         20   |          -0.8 |
-| 10:00  |              165 |            7.4 |     10.7 |                91.9 | NW               |         20.7 |           0.5 |
-| 12:00  |              165 |            7.4 |     10.5 |                91.2 | WNW              |         21.5 |           0.9 |
-| 14:00  |              165 |            7.3 |     10.4 |                90.4 | WNW              |         23.5 |          -0.1 |
-| 16:00  |              155 |            7.3 |     10.3 |                92.2 | WNW              |         25.6 |          -1.6 |
-| 18:00  |              155 |            7.4 |     10.3 |                92.1 | WNW              |         26.5 |          -2.6 |
+| 06:00  |            165   |            7.6 |     11   |                93.5 | WNW              |         15.3 |          -1.7 |
+| 08:00  |            165   |            7.4 |     10.9 |                92.5 | WNW              |         16.7 |          -0.4 |
+| 10:00  |            165   |            7.2 |     10.8 |                91.5 | NW               |         17.4 |           0.6 |
+| 12:00  |            165   |            7   |     10.6 |                90.4 | WNW              |         19.4 |           1   |
+| 14:00  |            165   |            6.9 |     10.3 |                89.1 | WNW              |         22   |           0.1 |
+| 16:00  |            162.4 |            7   |     10.2 |                89.4 | WNW              |         24   |          -1.4 |
+| 18:00  |            155   |            7.1 |     10.2 |                91   | WNW              |         24   |          -2.5 |
 
 
 
 | Time   |   sdir_1 |   swell_1 |   period_1 |   sdir_2 |   swell_2 |   period_2 |
 |:-------|---------:|----------:|-----------:|---------:|----------:|-----------:|
-| 06:00  |    152.2 |       7.3 |       11.1 |      0   |       0   |        0   |
-| 08:00  |    152.2 |       7.3 |       11   |      0   |       0   |        0   |
-| 10:00  |    153.3 |       7   |       10.9 |    348.4 |       2.7 |        4   |
-| 12:00  |    153.4 |       6.6 |       10.8 |    338.9 |       3.3 |        4.3 |
-| 14:00  |    152.8 |       6.2 |       10.7 |    327.3 |       3.8 |        4.3 |
-| 16:00  |    151.4 |       5.7 |       10.5 |    319.3 |       4.6 |        4.4 |
-| 18:00  |    149.8 |       5.3 |       10.5 |    318.1 |       5.2 |        4.8 |
+| 06:00  |    152   |       7.6 |       11.2 |      0   |       0   |        0   |
+| 08:00  |    152   |       7.4 |       11   |      0   |       0   |        0   |
+| 10:00  |    152   |       7.2 |       10.9 |      0   |       0   |        0   |
+| 12:00  |    152.3 |       6.8 |       10.8 |    350.4 |       1.8 |        3.6 |
+| 14:00  |    152.4 |       6.5 |       10.6 |    337.9 |       2.6 |        3.8 |
+| 16:00  |    159.2 |       6.1 |       10.4 |    327.3 |       3.6 |        4   |
+| 18:00  |    157.3 |       5.7 |       10.3 |    323.6 |       4.3 |        4.4 |
 
 
 
@@ -111,9 +111,9 @@ Plenty of leftover surf expected with wave heights remaining overhead for the AM
 
 Strong offshore wind expected with gusts getting in the 30kts range if this forecast holds. Not ideal, but plenty of barrels to be had. Don't expect particularly user friendly conditions.
 
-The water level seems to be really low. Be aware of that is looking to surf in the early AM or afternoon/evening.
+The water level seems to be really low. Be aware of that is looking to surf in the early AM or late afternoon/evening.
 
-Notes: Firing surf for the rest of us.
+Notes: Firing surf for the rest of us. Newer surfers should continue to sit this out.
 
 Best board: step up or hpsb
 
@@ -121,25 +121,25 @@ Best board: step up or hpsb
 
 | Time   |   Wave Direction |   Swell Height |   Period |   Energy Percentile | Wind Direction   |   Wind Speed |   Water Level |
 |:-------|-----------------:|---------------:|---------:|--------------------:|:-----------------|-------------:|--------------:|
-| 06:00  |              145 |            5   |     10.1 |                82.8 | WNW              |         12.4 |          -2   |
-| 08:00  |              145 |            4.6 |     10.1 |                80.3 | WNW              |         10.2 |          -1.7 |
-| 10:00  |              145 |            4.4 |     10.1 |                78.6 | W                |          9   |          -0.3 |
-| 12:00  |              145 |            4.3 |     10.2 |                77.7 | WSW              |          8.5 |           0.7 |
-| 14:00  |              145 |            4.2 |     10.2 |                77.1 | SW               |          8.5 |           0.5 |
-| 16:00  |              145 |            4.1 |     10.2 |                76.7 | SSW              |          9   |          -0.7 |
-| 18:00  |              145 |            4.1 |     10.2 |                76   | SSW              |          8.9 |          -1.7 |
+| 06:00  |              155 |            4.8 |     10   |                78.3 | WNW              |         11.1 |          -1.9 |
+| 08:00  |              145 |            4.4 |     10   |                77.6 | WNW              |          9   |          -1.7 |
+| 10:00  |              145 |            4.1 |     10   |                74.8 | W                |          7.8 |          -0.2 |
+| 12:00  |              145 |            3.9 |     10   |                72.6 | SW               |          7.4 |           0.8 |
+| 14:00  |              145 |            3.8 |     10   |                71.3 | SSW              |          7.5 |           0.4 |
+| 16:00  |              145 |            3.7 |     10.1 |                70.9 | S                |          9   |          -0.7 |
+| 18:00  |              145 |            3.7 |     10.1 |                70.9 | SSW              |         10   |          -1.6 |
 
 
 
 | Time   |   sdir_1 |   swell_1 |   period_1 |   sdir_2 |   swell_2 |   period_2 |
 |:-------|---------:|----------:|-----------:|---------:|----------:|-----------:|
-| 06:00  |    145.4 |       4.1 |       10.2 |    314.2 |       2.8 |        4   |
-| 08:00  |    148.9 |       4.2 |       10.3 |    335.8 |       2   |        4   |
-| 10:00  |    146.7 |       4.1 |       10.3 |    338.1 |       1.6 |        3.9 |
-| 12:00  |    144.7 |       4.1 |       10.3 |    334.5 |       1.3 |        3.6 |
-| 14:00  |    144   |       4   |       10.4 |    333.6 |       1   |        3.5 |
-| 16:00  |    143.9 |       4.1 |       10.4 |      0   |       0   |        0   |
-| 18:00  |    144.4 |       4.1 |       10.4 |      0   |       0   |        0   |
+| 06:00  |    147.2 |       4.1 |       10.2 |    329.2 |       2.5 |        4.2 |
+| 08:00  |    147.1 |       4   |       10.1 |    343.3 |       1.9 |        4.1 |
+| 10:00  |    144.6 |       3.9 |       10.1 |    345.5 |       1.5 |        3.9 |
+| 12:00  |    142.9 |       3.8 |       10.1 |    345.2 |       1.1 |        3.7 |
+| 14:00  |    141.8 |       3.7 |       10.1 |    345.4 |       0.9 |        3.5 |
+| 16:00  |    141.1 |       3.7 |       10.2 |      0   |       0   |        0   |
+| 18:00  |    142.8 |       3.7 |       10.2 |      0   |       0   |        0   |
 
 
 
@@ -152,7 +152,7 @@ Best board: step up or hpsb
 
 Another potentially very fun day of surf with wave heights in the chest+ range (assuming the forecast holds). I have some doubts about the amount of size, but I'd expect this to be a good day of surf regardless.
 
-Light offshore wind expected and much more user friendly than earlier in the week.
+Light offshore wind expected and much more user friendly than earlier in the week. Wind turns out of the south for the afternoon.
 
 Notes: Fun, rippable surf with user friendly conditions expected.
 
@@ -162,25 +162,25 @@ Best board: daily driver
 
 | Time   |   Wave Direction |   Swell Height |   Period |   Energy Percentile | Wind Direction   |   Wind Speed |   Water Level |
 |:-------|-----------------:|---------------:|---------:|--------------------:|:-----------------|-------------:|--------------:|
-| 06:00  |              145 |            4   |      9.9 |                73.2 | NW               |         10.9 |          -1.2 |
-| 08:00  |              145 |            4.2 |      9.9 |                74.4 | NNW              |         12.9 |          -1.8 |
-| 10:00  |              145 |            4.3 |      9.8 |                74.9 | NW               |         14   |          -0.7 |
-| 12:00  |              145 |            4.3 |      9.7 |                74.2 | NW               |         14.7 |           0.5 |
-| 14:00  |              145 |            4.3 |      9.6 |                72.7 | NW               |         14.7 |           1   |
-| 16:00  |              135 |            4.2 |      9.5 |                73.4 | WNW              |         14.8 |           0.2 |
-| 18:00  |              135 |            4.1 |      9.5 |                72   | WNW              |         14.6 |          -1.3 |
+| 06:00  |            145   |            3.6 |      9.7 |                65.8 | NW               |          9   |          -1.1 |
+| 08:00  |            145   |            3.7 |      9.6 |                66.2 | NW               |         11   |          -1.7 |
+| 10:00  |            135   |            3.9 |      9.5 |                70.3 | NW               |         12.8 |          -0.6 |
+| 12:00  |            135   |            4   |      9.5 |                71.3 | NW               |         12.9 |           0.5 |
+| 14:00  |            132.4 |            4   |      9.5 |                72.1 | NW               |         12.9 |           1   |
+| 16:00  |            125   |            3.9 |      9.6 |                73.2 | WNW              |         12.6 |           0.1 |
+| 18:00  |            125   |            3.9 |      9.5 |                72.9 | WNW              |         12.7 |          -1.4 |
 
 
 
 | Time   |   sdir_1 |   swell_1 |   period_1 |   sdir_2 |   swell_2 |   period_2 |
 |:-------|---------:|----------:|-----------:|---------:|----------:|-----------:|
-| 06:00  |    146.6 |       4   |       10   |      0   |       0   |        0   |
-| 08:00  |    147.6 |       3.9 |       10   |    340   |       1.5 |        2.7 |
-| 10:00  |    148.6 |       3.9 |        9.9 |    342.8 |       1.9 |        3.1 |
-| 12:00  |    148.2 |       3.8 |        9.8 |    340   |       2.1 |        3.3 |
-| 14:00  |    146.8 |       3.6 |        9.7 |    336   |       2.3 |        3.5 |
-| 16:00  |    144.7 |       3.4 |        9.7 |    331.2 |       2.4 |        3.5 |
-| 18:00  |    142.6 |       3.2 |        9.7 |    328   |       2.5 |        3.6 |
+| 06:00  |    143.4 |       3.6 |        9.8 |      0   |       0   |        0   |
+| 08:00  |    142.6 |       3.7 |        9.8 |      0   |       0   |        0   |
+| 10:00  |    143.2 |       3.6 |        9.7 |    329.2 |       1.5 |        2.7 |
+| 12:00  |    142.6 |       3.5 |        9.8 |    329.6 |       1.7 |        2.9 |
+| 14:00  |    132.3 |       3.2 |        9.9 |    329.5 |       2.4 |        4.2 |
+| 16:00  |    132.1 |       3.2 |       10   |    327.4 |       2.3 |        4.2 |
+| 18:00  |    138.7 |       3.4 |       10.1 |    324   |       1.9 |        3.1 |
 
 
 
@@ -201,13 +201,25 @@ Best baord: daily driver
 
 | Time   |   Wave Direction |   Swell Height |   Period |   Energy Percentile | Wind Direction   |   Wind Speed |   Water Level |
 |:-------|-----------------:|---------------:|---------:|--------------------:|:-----------------|-------------:|--------------:|
-| 06:00  |              125 |            3.8 |        9 |                66.8 | NW               |         12.9 |          -0.4 |
+| 06:00  |              125 |            4   |     14.5 |                95.9 | NW               |         11   |          -0.4 |
+| 08:00  |              125 |            4   |     14   |                94.8 | NW               |         11   |          -1.7 |
+| 10:00  |              125 |            4   |     13.6 |                94.1 | NW               |         11.1 |          -1.5 |
+| 12:00  |              125 |            3.9 |     13.4 |                93.4 | NW               |         10.1 |          -0.1 |
+| 14:00  |              125 |            3.8 |     13.2 |                92.5 | NW               |          8.9 |           1.1 |
+| 16:00  |              125 |            3.8 |     12.7 |                90.5 | NW               |          8   |           0.9 |
+| 18:00  |              125 |            3.7 |     12.4 |                88.6 | NW               |          7.5 |          -0.4 |
 
 
 
 | Time   |   sdir_1 |   swell_1 |   period_1 |   sdir_2 |   swell_2 |   period_2 |
 |:-------|---------:|----------:|-----------:|---------:|----------:|-----------:|
-| 06:00  |    137.4 |         3 |         10 |    325.9 |       2.4 |        3.5 |
+| 06:00  |    131.1 |       3.6 |       14.7 |    338.7 |       1.8 |        3.3 |
+| 08:00  |    130.2 |       3.6 |       14.2 |    339.6 |       1.7 |        3.2 |
+| 10:00  |    129.1 |       3.5 |       13.8 |    337.9 |       1.8 |        3.2 |
+| 12:00  |    128.7 |       3.5 |       13.6 |    341.3 |       1.7 |        3.2 |
+| 14:00  |    128   |       3.5 |       13.4 |    342.8 |       1.6 |        3.2 |
+| 16:00  |    127.1 |       3.4 |       13.1 |    343.9 |       1.5 |        3.1 |
+| 18:00  |    126.5 |       3.3 |       12.6 |    344.5 |       1.4 |        3   |
 
 
 
@@ -218,9 +230,33 @@ Best baord: daily driver
 | 14:32  | H      |          3.76 |
 | 20:47  | L      |          0.1  |
 
-It's hard to imagine there will still be waves, but if this holds we're looking at more stomach high+ surf with cross-offshore wind.
+Long period ESE swell for Saturday. Closeouts are likely to be an issue, but this is another day to watch closely. Side-offshore wind.
 
 Notes: Pretty far out, check back later.
+
+
+### Sunday 12/20
+
+| Time   |   Wave Direction |   Swell Height |   Period |   Energy Percentile | Wind Direction   |   Wind Speed |   Water Level |
+|:-------|-----------------:|---------------:|---------:|--------------------:|:-----------------|-------------:|--------------:|
+| 06:00  |              125 |            3.3 |     11.2 |                78.7 | NW               |            9 |           0.7 |
+
+
+
+| Time   |   sdir_1 |   swell_1 |   period_1 |   sdir_2 |   swell_2 |   period_2 |
+|:-------|---------:|----------:|-----------:|---------:|----------:|-----------:|
+| 06:00  |    124.3 |         3 |       11.4 |    350.7 |       1.3 |        2.9 |
+
+
+
+| Time   | Tide   |   Height (ft) |
+|:-------|:-------|--------------:|
+| 03:07  | H      |          4.66 |
+| 09:47  | L      |          0.21 |
+| 15:39  | H      |          3.83 |
+| 21:42  | L      |         -0.12 |
+
+More waves if the forecast is to be believed.
 
 ---
 
